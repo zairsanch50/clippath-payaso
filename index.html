@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payaso</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        .contenedor{
+            width: 400px;
+            height: 700px;
+            background-color: rgb(187, 255, 0);
+            position: relative;
+            margin: 0 auto;
+            background-size: cover;
+            overflow: hidden;
+        }
+        .gorro{
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            left: 150px;
+            top: 95px;
+            z-index: 1;
+            background-image: url(img/ropa.jpg);
+            background-size: cover;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+        .cabeza{
+            width: 120px;
+            height: 120px;
+            position: absolute;
+            left: 140px;
+            top: 150px;
+            background-image: url(img/cabeza.png);
+            background-size: cover;
+            clip-path: circle(50% at 50% 50%);
+        }
+        .cuerpo{
+            width: 100px;
+            height: 200px;
+            position: absolute;
+            left: 150px;
+            top: 260px;
+            z-index: 1;
+            background-image: url(img/ropa.jpg);
+            background-size: cover;
+            clip-path: polygon(39% 0, 58% 0, 78% 100%, 21% 100%);
+        }
+        .brazoI{
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            left: 100px;
+            top: 250px;
+             background-image: url(img/ropa.jpg);
+            background-size: cover;
+            clip-path: polygon(23% 29%, 100% 30%, 100% 70%, 21% 70%, 0% 50%);
+
+        }
+        .brazoD{
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            left: 200px;
+            top: 250px;
+             background-image: url(img/ropa.jpg);
+            background-size: cover;
+            clip-path: polygon(0 30%, 75% 30%, 100% 50%, 75% 70%, 0 70%);
+        }
+        .pieI{
+            background-color: red;
+            width: 150px;
+            height: 100px;
+            position: absolute;
+            left: 80px;
+            top: 420px;
+            clip-path: ellipse(25% 14% at 50% 50%);
+
+        }
+        .pieD{
+            background-color: red;
+            width: 150px;
+            height: 100px;
+            position: absolute;
+            left: 170px;
+            top: 420px;
+            clip-path: ellipse(25% 14% at 50% 50%);
+
+        }
+        .c{
+            position: absolute;
+            width: 400px;
+            height: 700px;
+            margin-top: 80px;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <div class="c">
+            <div class="gorro"></div>
+            <div class="cabeza"></div>
+            <div class="cuerpo"></div>
+            <div class="brazoI"></div>
+            <div class="brazoD"></div>
+            <div class="pieI"></div>
+            <div class="pieD"></div>
+        </div>
+    </div>
+</body>
+</html>
